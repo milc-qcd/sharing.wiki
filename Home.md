@@ -1,2 +1,3 @@
-Policy for Sharing Lattice Files
+# MILC and Fermilab/Lattice Collaboration Policy for Sharing Lattice Files
+
 
