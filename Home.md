@@ -1,4 +1,4 @@
-## For the lattice sharing policy, please use [https://github.com/milc-qcd/sharing/wiki/LatticeSharing](https://github.com/milc-qcd/sharing/wiki/LatticeSharing)
+## For the lattice sharing policy, please see [https://github.com/milc-qcd/sharing/wiki/LatticeSharing](https://github.com/milc-qcd/sharing/wiki/LatticeSharing)
 
 
 
