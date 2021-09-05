@@ -1,4 +1,4 @@
-# MILC and Fermilab/Lattice Collaboration Policy for Sharing Lattice Files
+## For the lattice sharing policy, please use [https://github.com/milc-qcd/sharing/wiki/LatticeSharing](https://github.com/milc-qcd/sharing/wiki/LatticeSharing)
 
-(This document is under construction.)
+
 
