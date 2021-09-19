@@ -12,5 +12,4 @@ restriction, and provide guidance on a bibliographic citation.
 
 [Guidance on Citing](https://docs.google.com/viewer?url=https://github.com/milc-qcd/sharing/wiki/acknowledge_milc_lattices.pdf)
 
-## (This document is under construction.)
 
