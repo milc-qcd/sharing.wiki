@@ -10,7 +10,7 @@ restriction, and provide guidance on a bibliographic citation.
 
 [List of lattices shared without restriction](https://docs.google.com/spreadsheets/d/1luGfChiPg9XY78ibbU6AavOr1QLHPLG2CwbFNYs_kAQ/)
 
-[Guidance on Citing](https://github.com/milc-qcd/sharing/wiki/acknowledge_milc_lattices.pdf)
+[Guidance on Citing](https://docs.google.com/viewer?url=https://github.com/milc-qcd/sharing/wiki/acknowledge_milc_lattices.pdf)
 
 ## (This document is under construction.)
 
