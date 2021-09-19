@@ -6,7 +6,7 @@ highly-improved staggered sea quarks.  The following documents
 describe the policy, list the lattices that are shared without
 restriction, and provide guidance on a bibliographic citation.
 
-[Sharing Policy](https://github.com/milc-qcd/sharing/wiki/MILC_HISQ_Sharing_Policy.pdf)
+[Sharing Policy](https://docs.google.com/viewer?url=https://github.com/milc-qcd/sharing/wiki/MILC_HISQ_Sharing_Policy.pdf)
 
 [List of lattices shared without restriction](https://docs.google.com/spreadsheets/d/1luGfChiPg9XY78ibbU6AavOr1QLHPLG2CwbFNYs_kAQ/)
 
